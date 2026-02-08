@@ -189,9 +189,3 @@ These criteria test for **ideal agentic behavior**:
 | Success Rate % | Tests meeting ALL strict criteria / Total tests |
 | Avg Tool Calls | Average number of tool invocations per test |
 | Output | The model's final response text |
-
----
-
-## 📄 License
-
-This project is for educational and research purposes.
