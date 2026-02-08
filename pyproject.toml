@@ -1,0 +1,24 @@
+[project]
+name = "llm-benchmark"
+version = "0.1.0"
+description = "Local LLM benchmark comparing Qwen 2.5 Coder 7B and Llama 3.1 8B"
+requires-python = ">=3.10"
+dependencies = [
+    "llama-cpp-python>=0.2.0",
+    "mcp>=1.0.0",
+    "huggingface_hub>=0.20.0",
+    "pandas>=2.0.0",
+    "tqdm>=4.65.0",
+    "jupyter>=1.0.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "ipykernel>=6.0.0",
+    "nest_asyncio>=1.5.0",
+]
+
+[tool.uv]
+dev-dependencies = []
+
+# Tell hatch this is a flat-layout project with scripts at the root
+[tool.hatch.build.targets.wheel]
+packages = ["."]

@@ -1,0 +1,13 @@
+model,quantization,temperature,Successes,Total Tests,Success Rate,Avg Tool Calls,Success Rate %
+Llama-3.1-8B-Instruct,q4_k_m,0.0,120,240,0.5,2.125,50.0
+Llama-3.1-8B-Instruct,q4_k_m,0.2,167,240,0.6958,1.7042,69.58
+Llama-3.1-8B-Instruct,q8_0,0.0,180,240,0.75,1.75,75.0
+Llama-3.1-8B-Instruct,q8_0,0.2,175,240,0.7292,1.7,72.92
+Llama-3.1-Storm-8B,q4_k_m,0.0,150,240,0.625,1.5,62.5
+Llama-3.1-Storm-8B,q4_k_m,0.2,150,240,0.625,1.5,62.5
+Llama-3.1-Storm-8B,q8_0,0.0,210,240,0.875,1.125,87.5
+Llama-3.1-Storm-8B,q8_0,0.2,209,240,0.8708,1.1417,87.08
+Qwen2.5-Coder-7B-Instruct,q4_k_m,0.0,210,240,0.875,0.875,87.5
+Qwen2.5-Coder-7B-Instruct,q4_k_m,0.2,178,240,0.7417,0.6792,74.17
+Qwen2.5-Coder-7B-Instruct,q8_0,0.0,180,240,0.75,0.625,75.0
+Qwen2.5-Coder-7B-Instruct,q8_0,0.2,168,240,0.7,0.6333,70.0
